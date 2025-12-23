@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Kristin",
+      "email": "Cooper_Kristin@gmail.com",
+      "avatar": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg",
+      "learnedMinutesToday": 46,
+      "dailyGoalMinutes": 60,
+      "totalHours": 468,
+      "totalDays": 554
+    },
+    {
+      "id": "0fd7",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "Balaji@16",
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
+      "learnedMinutesToday": 0,
+      "dailyGoalMinutes": 60,
+      "totalHours": 0,
+      "totalDays": 0
+    },
+    {
+      "id": "c696",
+      "name": "Manish",
+      "email": "manish@gmail.com",
+      "password": "Balaji@16",
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
+      "learnedMinutesToday": 0,
+      "dailyGoalMinutes": 60,
+      "totalHours": 0,
+      "totalDays": 0
+    },
+    {
+      "id": "5c30",
+      "name": "Raman",
+      "email": "raman@gmail.com",
+      "password": "Balaji@16",
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
+      "learnedMinutesToday": 0,
+      "dailyGoalMinutes": 60,
+      "totalHours": 0,
+      "totalDays": 0
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "Product Design v1.0",
+      "category": "Design",
+      "teacher": "Robertson Connie",
+      "price": 190,
+      "hours": 16,
+      "lessons": 24,
+      "thumbnail": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg",
+      "tag": "Bestseller",
+      "isNew": false,
+      "isPopular": true,
+      "color": "#FFE4EC"
+    },
+    {
+      "id": "2",
+      "title": "Java Development",
+      "category": "Coding",
+      "teacher": "Nguyen Shane",
+      "price": 190,
+      "hours": 14,
+      "lessons": 18,
+      "thumbnail": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg",
+      "tag": "New",
+      "isNew": true,
+      "isPopular": true,
+      "color": "#D9E8FF"
+    },
+    {
+      "id": "3",
+      "title": "Visual Design",
+      "category": "Design",
+      "teacher": "Bert Pullman",
+      "price": 250,
+      "hours": 14,
+      "lessons": 16,
+      "thumbnail": "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg",
+      "tag": "Hot",
+      "isNew": false,
+      "isPopular": false,
+      "color": "#D9F2EC"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1",
+      "courseId": 1,
+      "title": "Welcome to the Course",
+      "duration": "6:10",
+      "videoUrl": "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4",
+      "order": 1
+    },
+    {
+      "id": "2",
+      "courseId": 1,
+      "title": "Process overview",
+      "duration": "6:10",
+      "videoUrl": "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4",
+      "order": 2
+    },
+    {
+      "id": "3",
+      "courseId": 1,
+      "title": "Discovery",
+      "duration": "6:10",
+      "videoUrl": "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4",
+      "order": 3,
+      "locked": true
+    }
+  ],
+  "userCourses": [
+    {
+      "id": "1",
+      "userId": 1,
+      "courseId": 1,
+      "completedLessons": 14
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "courseId": 2,
+      "completedLessons": 12
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "courseId": 3,
+      "completedLessons": 10
+    },
+    {
+      "id": "69e0",
+      "userId": 0,
+      "courseId": "3",
+      "completedLessons": 0
+    },
+    {
+      "id": "4c65",
+      "userId": 0,
+      "courseId": "1",
+      "completedLessons": 0
+    },
+    {
+      "id": "0934",
+      "userId": 5,
+      "courseId": "1",
+      "completedLessons": 0
+    }
+  ]
+}
